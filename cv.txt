@@ -1,0 +1,42 @@
+ANIMESH SINGH
+Jamshedpur, Jharkhand | +91 9905349150 | animeshsinghrajp005@gmail.com
+LinkedIn: https://www.linkedin.com/in/01animeshsingh
+GitHub: https://github.com/animeshgit01
+
+SUMMARY
+Front-end developer and BCA student with hands-on experience building
+responsive web applications. Skilled in React, JavaScript and Python,
+with a strong foundation in data science and machine learning.
+
+SKILLS
+Languages: JavaScript, Python, Java, C, PHP, SQL
+Frontend: HTML, CSS, React, Bootstrap 5, Responsive Web Design
+Backend and Databases: Node.js, Express, Flask, SQLite, MySQL,
+REST API Integration
+Data Science: NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn,
+Data Analysis, Data Visualization, Machine Learning
+Tools: Git, GitHub, VS Code, Chrome DevTools
+
+PROJECTS
+MediCare Pharmacy | Node.js, Express, SQLite, Bootstrap 
+- Built a pharmacy management website with a customer site and an
+  admin dashboard
+- Used HTML, CSS, JavaScript, Chart.js and PDFKit
+
+Restaurant Market Analysis | Python, Pandas, NumPy, Scikit-learn
+- Cleaned and analyzed 50,000+ Bangalore restaurant records
+- Explored pricing, rating and locality trends with Matplotlib
+  and Seaborn
+- Built a Random Forest model to predict ratings from cost and location
+
+Job Hunt Assistant | Python, Flask, Greenhouse API, Claude API
+- Building a web app that searches Greenhouse job listings by company
+  and role
+- Using the Claude API to tailor a CV to each job description and
+  export it as a Word file
+
+EDUCATION
+Bachelor of Computer Applications (BCA)
+Sikkim Manipal Institute of Technology | April 2024 - May 2027
+Class XII (CBSE), Shree Krishna International School | 2023 - 2024
+Class X (ICSE), St. Joseph's Convent High School | 2021 - 2022

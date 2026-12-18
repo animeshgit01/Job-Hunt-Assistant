@@ -1,0 +1,11 @@
+<!doctype html>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job Hunt Dashboard</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<nav>
+  <h2>Job Hunt</h2>
+  {% for key, url, label in nav %}<a href="{{ url }}" class="{{ 'on' if key == active else '' }}">{{ label }}</a>{% endfor %}
+</nav>
+<main>
+{% block content %}{% endblock %}
+</main>

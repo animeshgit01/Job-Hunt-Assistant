@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Welcome back, {{ dev.name.split()[0] }} 👋</h1>
+<div class="stats">
+  <div class="stat"><b>{{ total_companies }}</b><span>Companies tracked</span></div>
+  <div class="stat"><b>{{ last.total if last else "-" }}</b><span>Jobs in last search</span></div>
+  <div class="stat"><b>{{ last.strong if last else "-" }}</b><span>Strong matches</span></div>
+  <div class="stat"><b>{{ last.skills|length if last else "-" }}</b><span>Skills found in CV</span></div>
+</div>
+<p><a class="btn" href="/jobs?search=1">Search jobs now</a></p>
+
+<div class="box row">
+  <h3 style="margin-top:0">Top matches from your last search</h3>
+  {% if last %}
+    <p style="color:#6b7280">Searched on {{ last.time }}</p>
+    {% for j in last.top %}
+      <p><b>{{ j.title }}</b> ({{ j.place }}) - {{ j.pct }}% match
+      <a href="{{ j.link }}" target="_blank">Apply</a></p>
+    {% else %}
+      <p>No matches in that search.</p>
+    {% endfor %}
+  {% else %}
+    <p>No search yet. Click <b>Search jobs now</b> to start.</p>
+  {% endif %}
+</div>
+
+<div class="box links row">
+  <p style="margin-top:0"><b>Quick links</b></p>
+  {% for name, url in big %}<a href="{{ url }}" target="_blank">{{ name }}</a>{% endfor %}
+</div>
+{% endblock %}

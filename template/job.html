@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Jobs</h1>
+<form class="box" method="post" enctype="multipart/form-data">
+  <p style="margin-top:0"><b>Upload your CV</b> (.docx or .txt), or leave empty to use cv.txt</p>
+  <input type="file" name="cv" accept=".docx,.txt">
+  <p><button>Search Jobs</button></p>
+</form>
+
+{% if searched %}
+  <p>Skills found in your CV: <b>{{ mine|join(", ") }}</b></p>
+  <p><b>{{ jobs|length }}</b> jobs found</p>
+{% endif %}
+
+{% for pct, label, title, place, matched, missing, link in jobs %}
+  <div class="card">
+    <span class="badge {{ label }}">{{ label }} match · {{ pct }}%</span>
+    <h3>{{ title }}</h3>
+    <p class="place">📍 {{ place }}</p>
+    {% for s in matched %}<span class="tag">{{ s }}</span>{% endfor %}
+    {% for s in missing %}<span class="tag miss">missing: {{ s }}</span>{% endfor %}
+    <p><a class="apply" href="{{ link }}" target="_blank">Apply Now</a></p>
+  </div>
+{% else %}
+  {% if searched %}<div class="card">No new matches today. Check again tomorrow.</div>{% endif %}
+{% endfor %}
+{% endblock %}

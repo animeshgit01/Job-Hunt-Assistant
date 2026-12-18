@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Companies</h1>
+<p>Jobs from these companies are checked every time you search.</p>
+{% for name, names in sources %}
+  <div class="box links row">
+    <p style="margin-top:0"><b>{{ name }}</b> ({{ names|length }})</p>
+    {% for n in names %}<span class="tag">{{ n }}</span>{% endfor %}
+  </div>
+{% endfor %}
+<div class="box links row">
+  <p style="margin-top:0"><b>Big company career pages</b> (apply on their own sites)</p>
+  {% for name, url in big %}<a href="{{ url }}" target="_blank">{{ name }}</a>{% endfor %}
+</div>
+<p style="color:#6b7280">To add a company, put its name in the matching list at the top of app.py.</p>
+{% endblock %}

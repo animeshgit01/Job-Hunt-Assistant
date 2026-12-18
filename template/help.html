@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>How it works</h1>
+<div class="box">
+  <ol>
+    <li><b>Upload your CV</b> on the Jobs page (or save it as cv.txt).</li>
+    <li>The app reads the skills in your CV.</li>
+    <li>It checks job boards for recent jobs in India for freshers.</li>
+    <li>Each job gets a <b>match percentage</b>: how many of the skills it asks for are in your CV.</li>
+    <li>Click <b>Apply Now</b> to open the company's own application page.</li>
+  </ol>
+</div>
+<div class="box row">
+  <h3 style="margin-top:0">Good to know</h3>
+  <ul>
+    <li>The percentage shows skill overlap only. It does not predict whether you will be shortlisted.</li>
+    <li>Only the listed companies are checked. For other companies use the career page links.</li>
+    <li>Always read the full job description before applying.</li>
+  </ul>
+</div>
+{% endblock %}

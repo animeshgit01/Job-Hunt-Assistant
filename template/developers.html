@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Developers</h1>
+<div class="box">
+  <div class="avatar">{{ dev.name.split()[0][0] }}{{ dev.name.split()[-1][0] }}</div>
+  <h2 style="margin:0">{{ Animesh-Singh }}</h2>
+  <p style="color:#6b7280">{{ dev.role }}<br>{{ dev.college }} | {{ dev.city }}</p>
+  <p>{% for s in dev.skills %}<span class="tag">{{ s }}</span>{% endfor %}</p>
+  <p class="links"><a href="{{ dev.github }}" target="_blank">GitHub</a>
+     <a href="{{ dev.linkedin }}" target="_blank">LinkedIn</a></p>
+</div>
+<div class="box row">
+  <h3 style="margin-top:0">About this project</h3>
+  <p>A job hunting dashboard that collects fresher jobs in India, reads a CV and ranks jobs by skill match.</p>
+  <p>Built with Python, Flask, HTML and CSS, using public job board APIs.</p>
+</div>
+{% endblock %}

@@ -3,7 +3,7 @@
 <h1>Developers</h1>
 <div class="box">
   <div class="avatar">{{ dev.name.split()[0][0] }}{{ dev.name.split()[-1][0] }}</div>
-  <h2 style="margin:0">{{ Animesh-Singh }}</h2>
+  <h2 style="margin:0">{{ dev.name }}</h2>
   <p style="color:#6b7280">{{ dev.role }}<br>{{ dev.college }} | {{ dev.city }}</p>
   <p>{% for s in dev.skills %}<span class="tag">{{ s }}</span>{% endfor %}</p>
   <p class="links"><a href="{{ dev.github }}" target="_blank">GitHub</a>
